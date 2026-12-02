@@ -139,7 +139,7 @@ Liang Yao (姚亮) is from Jiuquan City (酒泉市), Gansu Province (甘肃省),
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/RemoteZero.jpg' alt="RemoteZero framework" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/RemoteZero.jpg' alt="RemoteZero framework" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [RemoteZero: Geospatial Reasoning with Zero Labels](https://arxiv.org/pdf/2605.04451)
@@ -245,7 +245,7 @@ Hongbo Lu\*, **Liang Yao**\*, Chenghao He\*, Hao Han\*, Fan Liu, Wenlong Liao, T
 ## 📃 Others 
 - [RemoteEvolver: Expanding Earth Observation Capabilities through Agent Harness Evolution](https://arxiv.org/pdf/2611.27110v1).  *In arXiv2026*. Shengxiang Xu\*, **Liang Yao**\*, Shuyi Chen, Yishu Wang, Shimin Di, Fan Liu, Bishun Yao, Hanghui Guo, Xinyu Liu, Chengye Liang, Yuyu Luo, Min-Ling Zhan.
 
-- [RemoteShield: Enable Robust Multimodal Large Language Models for Earth Observation](https://arxiv.org/abs/2604.17243).  *In arXiv2026*. Rui Min\*, **Liang Yao**\*, Shiyu Miao\*, Shengxiang Xu, Yuxuan Liu, Chuanyi Zhang, Shimin Di, Fan Liu. [[减论]](https://mp.weixin.qq.com/s/zXHmvwiDcNUEyBxEVHPQpg) [[地球洞察]](https://mp.weixin.qq.com/s/3Ug4Trw5UUAKcg2G1KPfjg)
+- [RemoteShield: Enable Robust Multimodal Large Language Models for Earth Observation](https://arxiv.org/abs/2604.17243).  *In AAAI 2027*. Rui Min\*, **Liang Yao**\*, Shiyu Miao\*, Shengxiang Xu, Yuxuan Liu, Chuanyi Zhang, Shimin Di, Fan Liu. [[减论]](https://mp.weixin.qq.com/s/zXHmvwiDcNUEyBxEVHPQpg) [[地球洞察]](https://mp.weixin.qq.com/s/3Ug4Trw5UUAKcg2G1KPfjg)
 
 - [RemoteTrimmer: Adaptive Structural Pruning for Remote Sensing Image Classification](https://ieeexplore.ieee.org/abstract/document/10890085). *In IEEE ICASSP2025*. Guangwenjie Zou\*, **Liang Yao**\*, Fan Liu, Chuanyi Zhang, Xin Li, Ning Chen, Shengxiang Xu, Jun Zhou.
 
