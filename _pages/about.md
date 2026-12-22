@@ -198,7 +198,7 @@ Fan Liu, **Liang Yao**, Chuanyi Zhang, Ting Wu, Xinlei Zhang, Xiruo Jiang, Jun Z
 
 ## World (Action) Model
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technical Report</div><img src='images/ChangeJEPA.png' alt="ChangeJEPA learning and planning framework" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/ChangeJEPA.png' alt="ChangeJEPA learning and planning framework" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [ChangeJEPA: Learning and Planning in the Space of Changes](https://arxiv.org/abs/2612.32781)
