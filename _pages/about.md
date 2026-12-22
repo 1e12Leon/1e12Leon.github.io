@@ -205,21 +205,21 @@ Fan Liu, **Liang Yao**, Chuanyi Zhang, Ting Wu, Xinlei Zhang, Xiruo Jiang, Jun Z
 
 **Liang Yao**, Fan Liu, Hongbo Lu, Xiang Gu, Yijun Shen, Chuanyi Zhang, Pai Peng.
 
-**Code**: coming soon.
+[**Code**](https://github.com/1e12Leon/ChangeJEPA)
 
   - We propose ChangeJEPA, a world model that predicts task-relevant changes in position, angle, and apparent scale from visual observations and action sequences, then plans by matching predicted effects to the desired change between current and goal images.
 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technical Report</div><img src='images/DroneWAM.png' alt="DroneWAM framework and DroneNav-6D dataset" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 26</div><img src='images/DroneWAM.png' alt="DroneWAM framework and DroneNav-6D dataset" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [DroneWAM: Efficient World Action Model for Drone Visual Navigation](https://arxiv.org/abs/2609.33148)
 
 **Liang Yao**, Fan Liu, Hongbo Lu, Wei Xu, Jianyu Jiang, Yijun Shen, Chuanyi Zhang, Pai Peng.
 
-[[**Code**]](https://github.com/1e12Leon/DroneWAM) (coming soon)
+[[**Code**]](https://github.com/1e12Leon/DroneWAM)
 
   - We propose DroneWAM, an efficient world-action model for drone visual navigation that combines JEPA-based latent prediction, compact visual tokens, and adaptive rollout, together with DroneNav-6D for 6-DoF aerial navigation.
 
