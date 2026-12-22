@@ -26,6 +26,7 @@ Liang Yao (姚亮) is from Jiuquan City (酒泉市), Gansu Province (甘肃省),
 - **World (Action) Model**
 
 # 🔥 News
+- *2026.12*: We introduce [ChangeJEPA](https://arxiv.org/abs/2612.32781), a world model that learns and plans in the space of task-relevant geometric changes.
 - *2026.12*: "RemoteZero" and "RemoteShield" are accepted by AAAI. Congrats to [Rui Min](https://multimodality.group/author/%E9%97%B5%E9%94%90/)! &nbsp;🎉🎉
 - *2026.11*: "Towards Controllable Virtual UAV Benchmark Generation" is accepted by IEEE TGRS. &nbsp;🎉🎉
 - *2026.11*: I received the Hohai Shaohua Future Scholarship. 🎉🎉
@@ -196,6 +197,20 @@ Fan Liu, **Liang Yao**, Chuanyi Zhang, Ting Wu, Xinlei Zhang, Xiruo Jiang, Jun Z
 </div>
 
 ## World (Action) Model
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technical Report</div><img src='images/ChangeJEPA.png' alt="ChangeJEPA learning and planning framework" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[ChangeJEPA: Learning and Planning in the Space of Changes](https://arxiv.org/abs/2612.32781)
+
+**Liang Yao**, Fan Liu, Hongbo Lu, Xiang Gu, Yijun Shen, Chuanyi Zhang, Pai Peng.
+
+**Code**: coming soon.
+
+  - We propose ChangeJEPA, a world model that predicts task-relevant changes in position, angle, and apparent scale from visual observations and action sequences, then plans by matching predicted effects to the desired change between current and goal images.
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technical Report</div><img src='images/DroneWAM.png' alt="DroneWAM framework and DroneNav-6D dataset" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
