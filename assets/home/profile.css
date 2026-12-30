@@ -138,6 +138,7 @@ h1 span {
 .bio {grid-area:2/1;align-self:start;font-size:17px;line-height:1.65;letter-spacing:-.009em}
 .bio p + p {margin-top:12px}
 .bio p a {font-weight:500;white-space:nowrap}
+.bio a strong {color:inherit}
 .contact,.contact a,.resources,.resources a,.ready .expand,.coverage,footer a {display:flex;align-items:center}
 .contact {grid-area:3/1;flex-wrap:wrap;gap:10px 24px;margin-top:4px}
 .contact a {gap:7px;font-weight:500;color:var(--ink);font-size:15px;line-height:1.75}

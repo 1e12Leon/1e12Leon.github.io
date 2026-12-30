@@ -12,6 +12,7 @@ selected:
   scholar_id: ZeXyd9-uunAC
   summary: We propose ChangeJEPA, a world model that predicts task-relevant changes in position, angle, and apparent scale from visual observations and action sequences,
     then plans by matching predicted effects to the desired change between current and goal images.
+  project: https://changejepa.github.io/
   code: https://github.com/1e12Leon/ChangeJEPA
 - topic: remote
   image: RemoteZero.jpg
@@ -22,6 +23,7 @@ selected:
   scholar_id: _kc_bZDykSQC
   summary: We propose RemoteZero, a label-free reinforcement learning framework that uses semantic verification as an intrinsic reward and enables iterative self-evolution
     for geospatial reasoning.
+  project: https://remotefamily.github.io/RemoteZero.html
   code: https://github.com/1e12Leon/RemoteZero
 - topic: world
   image: DroneWAM.png
@@ -41,6 +43,7 @@ selected:
   paper: https://arxiv.org/abs/2604.07765
   scholar_id: KlAtU1dfN6UC
   summary: We propose RemoteAgent, an agentic system that uses RL-alignment to resolve intrinsic tasks while routing dense predictions via specialized tools.
+  project: https://remotefamily.github.io/RemoteAgent.html
   code: https://github.com/1e12Leon/RemoteAgent
   stars: https://img.shields.io/github/stars/1e12Leon/RemoteAgent?style=social
   coverage:
@@ -90,6 +93,7 @@ selected:
   paper: https://arxiv.org/pdf/2507.19280
   scholar_id: ULOm3_A8WrAC
   summary: We propose the first Reinforcement Learning (RL) based Remote Sensing reasoning workflow.
+  project: https://remotefamily.github.io/RemoteReasoner.html
   code: https://github.com/1e12Leon/RemoteReasoner
   coverage:
     Generative AI: https://mp.weixin.qq.com/s/g9GPABrKz1tmiUmJyYCBlg
@@ -103,6 +107,7 @@ selected:
   paper: https://arxiv.org/pdf/2505.18022
   scholar_id: Se3iqnhoufwC
   summary: We propose a referring expression segmentation (RES) based unification paradigm and a robust yet visual foundation model, RemoteSAM.
+  project: https://remotefamily.github.io/RemoteSAM.html
   code: https://github.com/1e12Leon/RemoteSAM
   stars: https://img.shields.io/github/stars/1e12Leon/RemoteSAM?style=social
   dataset: https://huggingface.co/datasets/1e12Leon/RemoteSAM_270K
@@ -133,11 +138,13 @@ other:
 - title: 'RemoteEvolver: Expanding Earth Observation Capabilities through Agent Harness Evolution'
   venue: arXiv 2026
   paper: https://arxiv.org/pdf/2611.27110v1
+  project: https://remotefamily.github.io/RemoteEvolver.html
   scholar_id: dhFuZR0502QC
   authors: Shengxiang Xu\*, **Liang Yao**\*, Shuyi Chen, Yishu Wang, Shimin Di, Fan Liu, Bishun Yao, Hanghui Guo, Xinyu Liu, Chengye Liang, Yuyu Luo, Min-Ling Zhan
 - title: 'RemoteShield: Enable Robust Multimodal Large Language Models for Earth Observation'
   venue: AAAI 2027
   paper: https://arxiv.org/abs/2604.17243
+  project: https://remotefamily.github.io/RemoteShield.html
   scholar_id: Zph67rFs4hoC
   authors: Rui Min\*, **Liang Yao**\*, Shiyu Miao\*, Shengxiang Xu, Yuxuan Liu, Chuanyi Zhang, Shimin Di, Fan Liu
   coverage:

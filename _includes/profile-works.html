@@ -51,8 +51,9 @@
       <article data-scholar-id="{{ work.scholar_id }}">
         <h3><a href="{{ work.paper }}">{{ work.title | escape }}</a></h3>
         <div class="authors">{{ work.authors | markdownify }}</div>
-        <div class="coverage">
+        <div class="resources coverage">
           <span class="venue">{{ work.venue }}</span>
+          {% if work.project %}<a href="{{ work.project }}"><svg class="icon" aria-hidden="true"><use href="#project"/></svg>Project</a>{% endif %}
           {% for link in work.coverage %}<a href="{{ link[1] }}">{{ link[0] }}</a>{% endfor %}
         </div>
       </article>
