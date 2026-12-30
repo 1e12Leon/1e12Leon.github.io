@@ -1,0 +1,83 @@
+coauthors: '[Shengxiang Xu](https://xushengxianggg.github.io/), [Wei Xu](https://multimodality.group/author/%E8%AE%B8%E7%8E%AE/), [Rui Min](https://multimodality.group/author/%E9%97%B5%E9%94%90/),
+  Rong Zhang, [Ting Wu](https://multimodality.group/author/%E5%90%B4%E5%A9%B7/), [Yijun Wang](https://multimodality.group/author/%E7%8E%8B%E7%BF%8C%E9%AA%8F/), [Xiang
+  Gu](https://multimodality.group/author/%E9%A1%BE%E7%BF%94/), [Junjie Zhou](https://multimodality.group/author/%E5%91%A8%E4%BF%8A%E6%9D%B0/)'
+honors:
+- year: '2026'
+  en: China Graphics Society Outstanding Master's Thesis Incentive Program (First Place)
+  zh: 中国图学学会优秀硕士学位论文激励计划（位次第一）
+- year: '2025'
+  en: '**Special Prize** at the 2025 Jiangsu Provincial Postgraduate Academic Innovation Conference on "Intelligent Unmanned Systems"'
+  zh: 江苏省研究生智能无人系统创新学术论坛**特等奖**
+- year: '2025'
+  en: Second Prize in the Outstanding Master's Thesis Award of the Jiangsu Province Instrumentation and Measurement Society
+  zh: 江苏省仪器仪表学会优秀硕士毕业论文二等奖
+- year: '2025'
+  en: Outstanding Master's Graduate Student, Hohai University
+  zh: 河海大学优秀毕业研究生
+- year: '2024'
+  en: Outstanding Graduate Student, Hohai University
+  zh: 河海大学优秀研究生
+- year: 2022–2024
+  en: First Prize of Academic Scholarship, Hohai University
+  zh: 河海大学研究生一等奖学金
+- year: '2024'
+  en: Second Prize of Science and Technology Award (Scientific Innovation), Jiangsu Institute of Information Technology Application
+  zh: 江苏省信息技术应用学会科学技术奖（科技创新）二等奖
+- year: '2024'
+  en: Outstanding Poster Award, Jiangsu Graduate Academic Innovation Forum on Intelligent Control and Marine Information Processing
+  zh: 江苏省研究生智能控制与海洋信息处理前沿学术创新论坛优秀海报奖
+- year: '2023'
+  en: Outstanding Volunteer, Jiangsu Association for Artificial Intelligence
+  zh: 江苏省人工智能学会优秀志愿者
+- year: 2018–2022
+  en: Outstanding Undergraduate Student Scholarship, Hohai University
+  zh: 河海大学优秀学生奖学金
+competitions:
+- year: '2024'
+  en: First Prize (Intelligent Transportation Track), National Final of Global Campus AI Algorithm Elite Competition
+  zh: 全球校园人工智能算法精英大赛智能交通赛道全国总决赛一等奖
+- year: '2024'
+  en: First Prize (Other Tracks), National Final of Global Campus AI Algorithm Elite Competition
+  zh: 全球校园人工智能算法精英大赛其他赛道全国总决赛一等奖
+- year: '2023'
+  en: Second Prize, Final of "Prospective Cup" Meta Intelligent Data Challenge
+  zh: '"远见杯"元智能数据挑战赛决赛二等奖'
+- year: '2022'
+  en: Third Prize, National Final of "China Software Cup" Software Design Competition
+  zh: '"中国软件杯"大学生软件设计大赛总决赛三等奖'
+- year: '2021'
+  en: Meritorious Winner, The Mathematical Contest in Modeling (MCM)
+  zh: 美国大学生数学建模大赛 Meritorious Winner
+- year: '2021'
+  en: Winning Solution Award, "Fight COVID-19 with Technology" Big Data Challenge (CCF Big Data & Computing Intelligence Contest)
+  zh: 中国计算机学会大数据与计算智能大赛"科技战疫"大数据公益挑战赛优胜方案奖
+- year: '2021'
+  en: Second Prize (Jiangsu Division), "Challenge Cup" National Undergraduate Academic Technology Works Competition
+  zh: '"挑战杯"全国大学生课外学术科技作品竞赛江苏省二等奖'
+talks:
+- month: Oct 2026
+  text: '**多模态遥感智能解译模型体系构建方法**, [第十一届中国图学大会激励计划论坛](https://www.cgn.net.cn/cms/show.action?code=publish_ff8080819a7b4430019c264458bc057c&siteid=100000&newsid=b75d21a9f74d40e4bcf16754cf9b3c12&channelid=0000000383),
+    Xiamen, China, Invited Talk.'
+- month: Jan 2026
+  text: '**AirNavigation: Let UAV Navigation Tell Its Own Story**, AAAI 2026, Singapore, Demo Presentation.'
+- month: Dec 2025
+  text: '**RemoteSAM: Towards Segment Anything for Earth Observation**, The 2025 Jiangsu Provincial Postgraduate Academic Innovation Conference on "Intelligent Unmanned
+    Systems", Nanjing, China, Oral Presentation.'
+- month: Nov 2025
+  text: '**RemoteSAM: Towards Segment Anything for Earth Observation**, MLA 2025, Nanjing, China, Top Conference Spotlight Talk.'
+- month: Oct 2025
+  text: '**UEMM-Air: Enable UAVs to Undertake More Multi-modal Tasks**, ACM MM 2025, Dublin, Ireland, Oral Presentation.'
+- month: Oct 2025
+  text: '**RemoteSAM: Towards Segment Anything for Earth Observation**, ACM MM 2025, Dublin, Ireland, Oral Presentation.'
+- month: May 2024
+  text: '**AerialFace: A Light Weight Framework for Unmanned Aerial Vehicle Face Recognition**, IEEE FG 2024, Istanbul, Turkey, Spotlight Presentation.'
+service:
+- International Conference on Machine Learning (**ICML**) · **Gold Reviewer**
+- Conference on Neural Information Processing Systems (**NeurIPS**)
+- AAAI Conference on Artificial Intelligence (**AAAI**)
+- ACL Rolling Review (**ARR**)
+- Conference on Computer Vision and Pattern Recognition (**CVPR**)
+- International Conference on Computer Vision (**ICCV**)
+- ACM International Conference on Multimedia (**ACM MM**)
+- Transactions on Machine Learning Research (**TMLR**)
+- Pattern Recognition (**PR**)

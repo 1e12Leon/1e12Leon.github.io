@@ -1,0 +1,152 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <link rel="icon" href="assets/home/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/home/profile.css">
+  <script>
+    try {
+      if (localStorage.getItem('ly-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch {}
+  </script>
+  <script defer src="assets/home/profile.js"></script>
+</head>
+<body>
+  {% assign author = site.author %}
+  {% assign works = site.data.works %}
+  {% assign profile = site.data.profile %}
+  {% include profile-icons.html %}
+  <a class="skip" href="#publications">Skip to publications</a>
+  <header class="mast">
+    <div class="wrap bar">
+      <a href="#about" class="brand"><img src="assets/home/mark.svg" width="37" height="32" alt="">Liang Yao</a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#news">News</a>
+        <a href="#experience">Experience</a>
+        <a href="#honors">Honors</a>
+        <details class="more-nav">
+          <summary>More <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></summary>
+          <div>
+            <a href="#competitions">Competitions</a>
+            <a href="#talks">Invited talks</a>
+            <a href="#collaborators">Co-authors</a>
+            <a href="#service">Academic service</a>
+          </div>
+        </details>
+      </nav>
+      <div class="tools">
+        <button id="theme" class="icon-button" aria-label="Dark mode" aria-pressed="false">
+          <svg class="icon" aria-hidden="true"><use class="light-only" href="#moon"/><use class="dark-only" href="#sun"/></svg>
+        </button>
+        <button id="hamburger" class="icon-button" aria-expanded="false" aria-controls="navigation" aria-label="Navigation menu">
+          <svg class="icon" aria-hidden="true"><use href="#menu"/><use href="#close"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="intro" id="about" aria-labelledby="name">
+      <div class="wrap opening">
+        <h1 id="name">Liang Yao <span lang="zh-Hans">姚亮</span></h1>
+        <div class="picture">
+          {% include flight.html %}
+          <a class="photo enlarge" href="{{ author.avatar }}" aria-label="Enlarge portrait of Liang Yao">
+            <img src="{{ author.avatar }}" alt="Liang Yao on horseback" fetchpriority="high" width="3241" height="3635">
+          </a>
+        </div>
+        <div class="bio">{{ content }}</div>
+        <div class="contact" role="group" aria-label="Contact and academic profiles">
+            <a href="mailto:{{ author.email }}" title="{{ author.email }}"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Email</a>
+            <a href="{{ author.googlescholar }}"><svg class="icon" aria-hidden="true"><use href="#scholar"/></svg>Google Scholar</a>
+            <a href="https://github.com/{{ author.github }}"><i class="github" aria-hidden="true"></i>GitHub</a>
+            <a href="{{ author.researchgate }}"><i class="rg" aria-hidden="true"></i>ResearchGate</a>
+            <a href="{{ author.orcid | remove: '“' | remove: '”' }}"><i class="orcid" aria-hidden="true"></i>ORCID</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap content">
+      {% include profile-works.html %}
+      <section id="news" class="block" aria-labelledby="news-title">
+        <h2 id="news-title">News</h2>
+        <ul class="timeline" id="updates" data-months="12" data-label="older updates">
+          {% for update in site.data.updates %}
+            <li><time class="when" datetime="{{ update.month | prepend: '1 ' | date: '%Y-%m' }}">{{ update.month }}</time><div>{{ update.text | markdownify }}</div></li>
+          {% endfor %}
+        </ul>
+      </section>
+
+      <section id="experience" class="block" aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience</h2>
+        {% for group in site.data.experience %}
+          <div class="career" id="{{ group.id }}">
+            <h3>{{ group.title }}</h3>
+            <ul>
+              {% for item in group.entries %}
+                <li>
+                  <div class="role"><strong>{{ item.position | escape }}</strong>{% if item.place %}, {{ item.place | markdownify | remove: '<p>' | remove: '</p>' }}{% endif %}</div>
+                  <span class="when">{{ item.period }}</span>
+                  {{ item.text | markdownify }}
+                </li>
+              {% endfor %}
+            </ul>
+          </div>
+        {% endfor %}
+      </section>
+
+      {% assign categories = 'honors,competitions,talks' | split: ',' %}
+      {% for key in categories %}
+        <section id="{{ key }}" class="block" aria-labelledby="{{ key }}-title">
+          {% case key %}
+            {% when 'honors' %}{% assign title = 'Honors and Awards' %}{% assign label = 'honors' %}
+            {% when 'competitions' %}{% assign title = 'Competitions' %}{% assign label = 'competitions' %}
+            {% when 'talks' %}{% assign title = 'Invited Talks' %}{% assign label = 'talks' %}
+          {% endcase %}
+          <h2 id="{{ key }}-title">{{ title }}</h2>
+          <ul class="timeline" id="{{ key }}-list" data-limit="3" data-label="more {{ label }}">
+            {% for item in profile[key] %}
+              <li>
+                <span class="when">{{ item.year | default: item.month }}</span>
+                <div>
+                  {{ item.en | default: item.text | markdownify }}
+                  {% if item.zh %}<div lang="zh-Hans">{{ item.zh | markdownify }}</div>{% endif %}
+                </div>
+              </li>
+            {% endfor %}
+          </ul>
+        </section>
+      {% endfor %}
+
+      <section class="block" id="collaborators" aria-labelledby="collaborators-title">
+        <h2 id="collaborators-title">Co-authors</h2>
+        <p>I help <a href="https://cies.hhu.edu.cn/2024/0521/c21613a280137/page.htm">Prof. Fan Liu</a> supervise undergraduate and graduate students, including {{ profile.coauthors | markdownify | strip | remove: '<p>' | remove: '</p>' }}.</p>
+      </section>
+      <section class="block" id="service" aria-labelledby="service-title">
+        <h2 id="service-title">Academic Service</h2>
+        <div class="career">
+          <h3>Reviewer</h3>
+          <ul>
+            {% for venue in profile.service %}
+              <li>{{ venue | markdownify }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap">
+    <span>© {{ site.time | date: '%Y' }} Liang Yao</span>
+    <a href="#about">Back to top <svg class="icon" aria-hidden="true"><use href="#up"/></svg></a>
+  </footer>
+  <dialog id="viewer" aria-label="Enlarged image">
+    <form method="dialog"><button class="icon-button" aria-label="Close image" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form>
+    <img alt="">
+  </dialog>
+</body>
+</html>

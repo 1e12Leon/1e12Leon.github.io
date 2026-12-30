@@ -1,0 +1,174 @@
+topics:
+  world: World Models
+  remote: Remote Sensing
+  uav: UAV Perception
+selected:
+- topic: world
+  image: ChangeJEPA.png
+  venue: arXiv 2026
+  title: 'ChangeJEPA: Learning and Planning in the Space of Changes'
+  authors: '**Liang Yao**, Fan Liu, Hongbo Lu, Xiang Gu, Yijun Shen, Chuanyi Zhang, Pai Peng'
+  paper: https://arxiv.org/abs/2612.32781
+  scholar_id: ZeXyd9-uunAC
+  summary: We propose ChangeJEPA, a world model that predicts task-relevant changes in position, angle, and apparent scale from visual observations and action sequences,
+    then plans by matching predicted effects to the desired change between current and goal images.
+  code: https://github.com/1e12Leon/ChangeJEPA
+- topic: remote
+  image: RemoteZero.jpg
+  venue: AAAI 2027
+  title: 'RemoteZero: Geospatial Reasoning with Zero Labels'
+  authors: '**Liang Yao**, Fan Liu, Shengxiang Xu, Chuanyi Zhang, Rui Min, Shimin Di, Yuhui Zheng'
+  paper: https://arxiv.org/pdf/2605.04451
+  scholar_id: _kc_bZDykSQC
+  summary: We propose RemoteZero, a label-free reinforcement learning framework that uses semantic verification as an intrinsic reward and enables iterative self-evolution
+    for geospatial reasoning.
+  code: https://github.com/1e12Leon/RemoteZero
+- topic: world
+  image: DroneWAM.png
+  venue: arXiv 2026
+  title: 'DroneWAM: Efficient World Action Model for Drone Visual Navigation'
+  authors: '**Liang Yao**, Fan Liu, Hongbo Lu, Wei Xu, Jianyu Jiang, Yijun Shen, Chuanyi Zhang, Pai Peng'
+  paper: https://arxiv.org/abs/2609.33148
+  scholar_id: Wp0gIr-vW9MC
+  summary: We propose DroneWAM, an efficient world-action model for drone visual navigation that combines JEPA-based latent prediction, compact visual tokens, and
+    adaptive rollout, together with DroneNav-6D for 6-DoF aerial navigation.
+  code: https://github.com/1e12Leon/DroneWAM
+- topic: remote
+  image: RemoteAgent.png
+  venue: TGRS 2026
+  title: 'RemoteAgent: Bridging Vague Human Intents and Earth Observation with RL-based Agentic MLLMs'
+  authors: '**Liang Yao**\*, Shengxiang Xu\*, Fan Liu, Chuanyi Zhang, Bishun Yao, Rui Min, Yongjun Li, Chaoqian Ouyang, Shimin Di, Min-Ling Zhang'
+  paper: https://arxiv.org/abs/2604.07765
+  scholar_id: KlAtU1dfN6UC
+  summary: We propose RemoteAgent, an agentic system that uses RL-alignment to resolve intrinsic tasks while routing dense predictions via specialized tools.
+  code: https://github.com/1e12Leon/RemoteAgent
+  stars: https://img.shields.io/github/stars/1e12Leon/RemoteAgent?style=social
+  coverage:
+    遥感与深度学习: https://mp.weixin.qq.com/s/0u47McXGmi7sBGGBFzZY_w
+    地球洞察: https://mp.weixin.qq.com/s/i6GUc0KnfND_GJoj2LviHA
+    空天视觉感知: https://mp.weixin.qq.com/s/oMQhlVXV-UIYE1tN_fTvog
+    深度学习研究生: https://mp.weixin.qq.com/s/8bmrGcbqLMZAVn9aL78suQ
+- topic: uav
+  image: UEMM-Air.jpg
+  venue: ACM MM 2025 · Oral
+  title: 'UEMM-Air: Enable UAVs to Undertake More Multi-modal Tasks'
+  authors: '**Liang Yao**, Fan Liu, Shengxiang Xu, Chuanyi Zhang, Shimin Di, Xing Ma, Jianyu Jiang, Zequan Wang, Jun Zhou'
+  paper: https://arxiv.org/pdf/2406.06230
+  scholar_id: roLk4NBRz8UC
+  summary: We build a new synthetic UAV-based environmental perception dataset, UEMM-Air. It exceeds existing works by a significant margin in terms of dataset size
+    (120,000), number of modalities (6), and variety of tasks (4).
+  dataset: https://github.com/1e12Leon/UEMM-Air
+  stars: https://img.shields.io/github/stars/1e12Leon/UEMM-Air?style=social
+- topic: world
+  image: RISE.png
+  venue: Technical Report
+  title: 'RISE: Adaptive Imagination for World Action Models'
+  authors: Hongbo Lu\*, **Liang Yao**\*, Chenghao He\*, Hao Han\*, Fan Liu, Wenlong Liao, Tao He, Pai Peng
+  paper: https://arxiv.org/abs/2608.20430
+  scholar_id: qxL8FJ1GzNcC
+  summary: We propose RISE (Refining Imagination through SElective Rollout), an adaptive imagination framework that makes sequential ROLL/STOP decisions based on
+    future planning gains, together with CounterDrive for safety-critical world-modeling research.
+  project: https://cowarobot-ai.github.io/RISE/
+  code: https://github.com/COOWAI/RISE
+  dataset: https://huggingface.co/datasets/COWARobot/CounterDrive
+- topic: world
+  image: DAWN.png
+  venue: Technical Report
+  title: The DAWN of World-Action Interactive Models
+  authors: Hongbo Lu\*, **Liang Yao**\*, Chenghao He\*, Haoyu Wang\*, Xiang Gu, Xianfei Li, Wenlong Liao, Tao He, Pai Peng
+  paper: https://arxiv.org/abs/2605.11550
+  scholar_id: M3ejUd6NZC8C
+  summary: We propose World-Action Interactive Models (WAIMs) and instantiate DAWN, a latent generative model that recursively couples world prediction with action
+    denoising for autonomous driving.
+  project: https://cowarobot-ai.github.io/DAWN
+  code: https://github.com/COOWAI/DAWN
+- topic: remote
+  image: RemoteReasoner.jpg
+  venue: AAAI 2026
+  title: 'RemoteReasoner: Towards Unifying Geospatial Reasoning Workflow'
+  authors: '**Liang Yao**, Fan Liu, Hongbo Lu, Chuanyi Zhang, Rui Min, Shengxiang Xu, Shimin Di, Pai Peng'
+  paper: https://arxiv.org/pdf/2507.19280
+  scholar_id: ULOm3_A8WrAC
+  summary: We propose the first Reinforcement Learning (RL) based Remote Sensing reasoning workflow.
+  code: https://github.com/1e12Leon/RemoteReasoner
+  coverage:
+    Generative AI: https://mp.weixin.qq.com/s/g9GPABrKz1tmiUmJyYCBlg
+    遥感与深度学习: https://mp.weixin.qq.com/s/r-9RNm3zIyrgAAnS-0aJaA
+    遥感Agent: https://mp.weixin.qq.com/s/zoXf3vHJ5_j0Rbl6ee2K7w
+- topic: remote
+  image: RemoteSAM.jpg
+  venue: ACM MM 2025 · Oral
+  title: 'RemoteSAM: Towards Segment Anything for Earth Observation'
+  authors: '**Liang Yao**\*, Fan Liu\*, Delong Chen\*, Chuanyi Zhang, Yijun Wang, Ziyun Chen, Wei Xu, Shimin Di, Yuhui Zheng'
+  paper: https://arxiv.org/pdf/2505.18022
+  scholar_id: Se3iqnhoufwC
+  summary: We propose a referring expression segmentation (RES) based unification paradigm and a robust yet visual foundation model, RemoteSAM.
+  code: https://github.com/1e12Leon/RemoteSAM
+  stars: https://img.shields.io/github/stars/1e12Leon/RemoteSAM?style=social
+  dataset: https://huggingface.co/datasets/1e12Leon/RemoteSAM_270K
+  coverage:
+    极市平台: https://mp.weixin.qq.com/s/caFm75zf5YEf8uwrWfsQTg
+    我爱计算机视觉: https://mp.weixin.qq.com/s/wNA42lEI-CEim_Tw1yCRnQ
+    遥感与深度学习: https://mp.weixin.qq.com/s/2xUJTyx-o8z1LE0-klXMxQ
+    码科智能: https://mp.weixin.qq.com/s/rg6JyAIENb0XTMfOu2KThw
+- topic: uav
+  image: SIFDAL.jpg
+  venue: TGRS 2025
+  title: Boost UAV-Based Object Detection via Scale-Invariant Feature Disentanglement and Adversarial Learning
+  authors: Fan Liu, **Liang Yao**, Chuanyi Zhang, Ting Wu, Xinlei Zhang, Xiruo Jiang, Jun Zhou
+  paper: https://ieeexplore.ieee.org/abstract/document/10976665
+  scholar_id: YsMSGLbcyi4C
+  code: https://github.com/1e12Leon/SIFDAL
+  coverage:
+    CVPaper: https://mp.weixin.qq.com/s/-BwASFULuvop5nayIS9CTA
+- topic: uav
+  image: PDIKD.jpg
+  venue: GRSL 2024
+  title: Domain-Invariant Progressive Knowledge Distillation for UAV-Based Object Detection
+  authors: '**Liang Yao**, Fan Liu, Chuanyi Zhang, Zhiquan Ou Ting Wu'
+  paper: https://ieeexplore.ieee.org/abstract/document/10745610
+  scholar_id: qjMakFHDy7sC
+  code: https://github.com/1e12Leon/PDIKD
+other:
+- title: 'RemoteEvolver: Expanding Earth Observation Capabilities through Agent Harness Evolution'
+  venue: arXiv 2026
+  paper: https://arxiv.org/pdf/2611.27110v1
+  scholar_id: dhFuZR0502QC
+  authors: Shengxiang Xu\*, **Liang Yao**\*, Shuyi Chen, Yishu Wang, Shimin Di, Fan Liu, Bishun Yao, Hanghui Guo, Xinyu Liu, Chengye Liang, Yuyu Luo, Min-Ling Zhan
+- title: 'RemoteShield: Enable Robust Multimodal Large Language Models for Earth Observation'
+  venue: AAAI 2027
+  paper: https://arxiv.org/abs/2604.17243
+  scholar_id: Zph67rFs4hoC
+  authors: Rui Min\*, **Liang Yao**\*, Shiyu Miao\*, Shengxiang Xu, Yuxuan Liu, Chuanyi Zhang, Shimin Di, Fan Liu
+  coverage:
+    减论: https://mp.weixin.qq.com/s/zXHmvwiDcNUEyBxEVHPQpg
+    地球洞察: https://mp.weixin.qq.com/s/3Ug4Trw5UUAKcg2G1KPfjg
+- title: 'RemoteTrimmer: Adaptive Structural Pruning for Remote Sensing Image Classification'
+  venue: IEEE ICASSP 2025
+  paper: https://ieeexplore.ieee.org/abstract/document/10890085
+  scholar_id: hqOjcs7Dif8C
+  authors: Guangwenjie Zou\*, **Liang Yao**\*, Fan Liu, Chuanyi Zhang, Xin Li, Ning Chen, Shengxiang Xu, Jun Zhou
+- title: 'AirNavigation: Let UAV Navigation Tell Its Own Story'
+  venue: AAAI 2026 Demo Track
+  paper: https://ojs.aaai.org/index.php/AAAI/article/view/42356
+  scholar_id: 8k81kl-MbHgC
+  authors: Jianyu Jiang, Zequan Wang, **Liang Yao**, Shengxiang Xu, Fan Liu
+- title: 'AerialFace: A Light Weight Framework for Unmanned Aerial Vehicle Face Recognition'
+  venue: IEEE FG 2024 · Highlight
+  paper: https://ieeexplore.ieee.org/abstract/document/10582027/
+  scholar_id: d1gkVwhDpl0C
+  authors: Zhiquan Ou\*, **Liang Yao**\*, Ting Wu, Fan Liu
+- title: 非空间配准的多模态目标检测决策融合策略
+  venue: 中国图象图形学报
+  paper: https://www.cjig.cn/zh/article/doi/10.11834/jig.250326/
+  authors: 张荣，**姚亮**，张奕欣，王翌骏，张传一，刘凡
+- title: 'Chain-of-Talkers (CoTalk): Fast Human Annotation of Dense Image Captions'
+  venue: EMNLP 2025
+  paper: https://arxiv.org/pdf/2505.22627
+  scholar_id: WF5omc3nYNoC
+  authors: Yijun Shen, Delong Chen, Fan Liu, Xingyu Wang, Chuanyi Zhang, **Liang Yao**, Yuhui Zheng
+- title: 'RobustFlow: Towards Robust Agentic Workflow Generation'
+  venue: arXiv 2025
+  paper: https://arxiv.org/pdf/2509.21834
+  scholar_id: _FxGoFyzp5QC
+  authors: Shengxiang Xu, Jiayi Zhang, Shimin Di, Yuyu Luo, **Liang Yao**, Hanmo Liu, Jia Zhu, Fan Liu, Min-Ling Zhang

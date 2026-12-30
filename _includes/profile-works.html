@@ -1,0 +1,66 @@
+<section id="publications" aria-labelledby="pub-title">
+  <div class="pub-head">
+    <h2 id="pub-title">Selected Publications</h2>
+    <div class="filters" role="group" aria-label="Filter selected publications">
+      <button data-topic="all" aria-pressed="true">All</button>
+      {% for topic in works.topics %}
+        <button data-topic="{{ topic[0] }}" aria-pressed="false">{{ topic[1] }}</button>
+      {% endfor %}
+    </div>
+  </div>
+  <div class="sr-only" role="status" id="result"></div>
+  <div id="papers">
+    {% for work in works.selected %}
+      <article class="paper" data-topic="{{ work.topic }}" data-scholar-id="{{ work.scholar_id }}">
+        <a href="images/{{ work.image }}" class="figure enlarge" aria-label="Enlarge figure for {{ work.title | escape }}">
+          <img src="images/{{ work.image }}" alt="{{ work.title | escape }} — research figure" {% unless forloop.first %}loading="lazy"{% endunless %}>
+          <svg class="icon" aria-hidden="true"><use href="#zoom"/></svg>
+        </a>
+        <div class="work">
+          <div class="venue">{{ work.venue }}</div>
+          <h3><a href="{{ work.paper }}">{{ work.title | escape }}</a></h3>
+          <div class="authors">{{ work.authors | markdownify }}</div>
+          <div class="resources">
+            <a href="{{ work.paper }}"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+            {% if work.project %}<a href="{{ work.project }}"><svg class="icon" aria-hidden="true"><use href="#project"/></svg>Project</a>{% endif %}
+            {% if work.code %}<a href="{{ work.code }}"><i class="github" aria-hidden="true"></i>Code</a>{% endif %}
+            {% if work.dataset %}<a href="{{ work.dataset }}"><svg class="icon" aria-hidden="true"><use href="#dataset"/></svg>Dataset</a>{% endif %}
+            {% if work.summary or work.coverage %}
+              <button class="expand" aria-expanded="false" aria-controls="summary-{{ forloop.index }}">Details <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+            {% endif %}
+          </div>
+          {% if work.summary or work.coverage %}
+            <div class="abstract" id="summary-{{ forloop.index }}">
+              {% if work.summary %}<p>{{ work.summary | escape }}</p>{% endif %}
+              {% if work.stars %}<a class="stars" data-badge="{{ work.stars }}" href="{{ work.code | default: work.dataset }}/stargazers">GitHub stars</a>{% endif %}
+              {% if work.coverage %}
+                <div class="coverage">Coverage
+                  {% for link in work.coverage %}<a href="{{ link[1] }}">{{ link[0] }}</a>{% endfor %}
+                </div>
+              {% endif %}
+            </div>
+          {% endif %}
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+  <p class="equal">* Equal contribution</p>
+  <details id="other-publications">
+    <summary>Other publications ({{ works.other.size }}) <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></summary>
+    {% for work in works.other %}
+      <article data-scholar-id="{{ work.scholar_id }}">
+        <h3><a href="{{ work.paper }}">{{ work.title | escape }}</a></h3>
+        <div class="authors">{{ work.authors | markdownify }}</div>
+        <div class="coverage">
+          <span class="venue">{{ work.venue }}</span>
+          {% for link in work.coverage %}<a href="{{ link[1] }}">{{ link[0] }}</a>{% endfor %}
+        </div>
+      </article>
+    {% endfor %}
+  </details>
+  <template id="citation">
+    <a class="citation" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#scholar"/></svg><span></span></a>
+  </template>
+  <script type="application/json" id="scholar-data" data-repository="{{ site.repository }}" data-cdn="{{ site.google_scholar_stats_use_cdn }}" data-local="{{ site.preview_feed }}">{{ site.data.scholar | jsonify | replace: '<', '\u003c' }}</script>
+  <script defer src="assets/home/citations.js"></script>
+</section>

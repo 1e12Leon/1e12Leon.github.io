@@ -1,0 +1,80 @@
+- month: Dec 2026
+  text: We introduced [ChangeJEPA](https://arxiv.org/abs/2612.32781), a world model that learns and plans in the space of task-relevant geometric changes.
+- month: Dec 2026
+  text: AAAI accepted **RemoteZero** and **RemoteShield**. Congrats to [Rui Min](https://multimodality.group/author/%E9%97%B5%E9%94%90/)!
+- month: Nov 2026
+  text: '"Towards Controllable Virtual UAV Benchmark Generation" was accepted by IEEE TGRS.'
+- month: Nov 2026
+  text: I received the Hohai Shaohua Future Scholarship.
+- month: Oct 2026
+  text: I was selected for the China Association for Science and Technology’s special program for the cultivation of young scientific and technological talent (Ph.D.
+    student track) [中国科协青年科技人才培育工程博士生专项计划].
+- month: Oct 2026
+  text: I received the National Scholarship for Postgraduate Students.
+- month: Sep 2026
+  text: We introduce [DroneWAM](https://arxiv.org/abs/2609.33148), an efficient world-action model for drone visual navigation with compact latent prediction and
+    adaptive rollout, together with the DroneNav-6D dataset.
+- month: Sep 2026
+  text: I was invited to attend the [China Graphics Conference Incentive Program Forum](https://www.cgn.net.cn/cms/show.action?code=publish_ff8080819a7b4430019c264458bc057c&siteid=100000&newsid=b75d21a9f74d40e4bcf16754cf9b3c12&channelid=0000000383)
+    and give an oral presentation.
+- month: Sep 2026
+  text: I earned the Excellent Master’s Thesis Incentive Program of the China Graphics Society (中国图学学会优秀硕士学位论文激励计划).
+- month: Aug 2026
+  text: We introduce [RISE](https://huggingface.co/papers/2608.20430), an adaptive imagination framework for World Action Models (WAMs) in autonomous driving.
+- month: Aug 2026
+  text: '"RemoteAgent: Bridging Vague Human Intents and Earth Observation with RL-based Agentic MLLMs" was accepted by IEEE TGRS.'
+- month: Jul 2026
+  text: '[RemoteHome](https://www.hhu.edu.cn/2026/0105/c23375a316159/page.htm) was selected for a poster presentation at [CSIG2026](http://youth.csig.org.cn/CSIG2026/views/qb.html)
+    at Kunming, China.'
+- month: Jul 2026
+  text: I received funding from the Postgraduate Research & Practice Innovation Program of Jiangsu Province.
+- month: Jun 2026
+  text: Two papers were accepted by ChinaMM 2026.
+- month: May 2026
+  text: A paper was accepted by Pattern Recognition.
+- month: May 2026
+  text: We propose World-Action Interactive Models and instantiate this task in autonomous driving with [DAWN](https://arxiv.org/abs/2605.11550).
+- month: May 2026
+  text: We propose [RemoteZero](https://arxiv.org/pdf/2605.04451). This work is still ongoing, and the code will be released in the next version.
+- month: Apr 2026
+  text: RemoteReasoner was selected for a poster presentation at [VALSE2026](https://valser.org/2026/#/poster) at Wuhan, China.
+- month: Apr 2026
+  text: We propose [RemoteShield](https://arxiv.org/abs/2604.17243), a Robust Multimodal Large Language Models for Earth Observation.
+- month: Apr 2026
+  text: We propose RemoteAgent, an agentic Earth Observation system.  [paper](https://arxiv.org/pdf/2604.07765) and [code](https://github.com/1e12Leon/RemoteAgent)
+    is released.
+- month: Feb 2026
+  text: A paper was accepted by IEEE GRSL.
+- month: Jan 2026
+  text: Happy new year! Our [RemoteHome](https://www.hhu.edu.cn/2026/0105/c23375a316159/page.htm) project was featured on Hohai University’s website.
+- month: Nov 2025
+  text: I earned **Special Prize (特等奖)** at the 2025 Jiangsu Provincial Postgraduate Academic Innovation Conference on "Intelligent Unmanned Systems"!
+- month: Nov 2025
+  text: '[RemoteReasoner: Towards Unifying Geospatial Reasoning Workflow](https://arxiv.org/pdf/2507.19280) was accepted by AAAI2026!'
+- month: Oct 2025
+  text: RemoteSAM was selected spotlight & poster presentation by [MLA2025](https://aiia.seu.edu.cn/mla25/main.htm) at Nanjing, China.
+- month: Oct 2025
+  text: '[AirNavigation](https://github.com/1e12Leon/AirNavigation) was accepted by AAAI2026 demo track!'
+- month: Sep 2025
+  text: A paper was accepted by Journal of Image and Graphics (中国图象图形学报)!
+- month: Aug 2025
+  text: Two papers were selected for poster presentations at [CSIG2025](http://youth.csig.org.cn/CSIG2025/) at Qingdao, China.
+- month: Aug 2025
+  text: I earned Second Prize in the Outstanding Master's Thesis Award of the Jiangsu Province Instrumentation and Measurement Society.
+- month: Aug 2025
+  text: '"UEMM-Air: Enable UAVs to Undertake More Multi-modal Tasks" was accepted by ACM MM 2025 (Oral)!'
+- month: Jul 2025
+  text: We introduce a geospatial reasoning workflow [RemoteReasoner](http://arxiv.org/abs/2507.19280). Model will be public available at next version.
+- month: Jul 2025
+  text: '"RemoteSAM: Towards Segment Anything for Earth Observation" was accepted by ACM MM 2025 (Oral)!'
+- month: Jun 2025
+  text: I earned my master's degree from HHU and was awarded the title of Outstanding Master's Graduate Student (7/234=3%).
+- month: May 2025
+  text: We introduce a referring expression segmentation-based unified paradigm and propose RemoteSAM, [paper](https://arxiv.org/abs/2505.18022) and [code](https://github.com/1e12Leon/RemoteSAM)
+    is released.
+- month: Apr 2025
+  text: '"Boost UAV-based Object Detection via Scale-Invariant Feature Disentanglement and Adversarial Learning" was accepted by IEEE TGRS.'
+- month: Dec 2024
+  text: '"RemoteTrimmer: Adaptive Structural Pruning for Remote Sensing Image Classification" was accepted by IEEE ICASSP.'
+- month: Oct 2024
+  text: '"Domain-invariant Progressive Knowledge Distillation for UAV-based Object Detection" was accepted by IEEE GRSL.'

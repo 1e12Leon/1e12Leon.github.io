@@ -1,0 +1,31 @@
+- title: Education
+  id: education
+  entries:
+    - period: Jun 2025 – Present
+      position: Ph.D. student
+      place: Hohai University
+      text: '[AIMGroup](https://multimodality.group/), College of Computer Science and Software Engineering. Supervised by [Prof. Fan Liu](https://cies.hhu.edu.cn/2024/0521/c21613a280137/page.htm) and [Prof. Chuanyi Zhang](https://ai.hhu.edu.cn/2023/0809/c17670a264073/page.htm).'
+    - period: Sep 2022 – Jun 2025
+      position: Master’s in Computer Science
+      place: Hohai University
+      text: '[AIMGroup](https://multimodality.group/), College of Computer Science and Software Engineering. Supervised by [Prof. Fan Liu](https://cies.hhu.edu.cn/2024/0521/c21613a280137/page.htm).'
+    - period: Sep 2018 – Jun 2022
+      position: Bachelor’s in Computer Science
+      place: Hohai University
+      text: College of Computer Science and Information.
+- title: Internships
+  id: internships
+  entries:
+    - period: Jun 2025 – Present
+      position: Research Intern
+      place: '[COWARobot](https://www.cowarobot.com/)'
+      text: Mentored by Dr. Pai Peng.
+- title: Research projects
+  id: projects
+  entries:
+    - period: '2026'
+      position: Postgraduate Research & Practice Innovation Program of Jiangsu Province
+      text: 江苏省研究生科研与实践创新项目（博士生）
+    - period: '2024'
+      position: Postgraduate Research & Practice Innovation Program of Jiangsu Province
+      text: 江苏省研究生科研与实践创新项目（硕士生）
