@@ -1,0 +1,231 @@
+{
+  "scholar_id": "sN6tNBcAAAAJ",
+  "updated": "2026-12-30T09:11:09+00:00",
+  "citedby": 472,
+  "publications": {
+    "sN6tNBcAAAAJ:ULOm3_A8WrAC": {
+      "bib": {
+        "title": "Remotereasoner: Towards unifying geospatial reasoning workflow"
+      },
+      "num_citations": 118,
+      "cites": "5742847425551765920"
+    },
+    "sN6tNBcAAAAJ:Se3iqnhoufwC": {
+      "bib": {
+        "title": "RemoteSAM: Towards Segment Anything for Earth Observation"
+      },
+      "num_citations": 103,
+      "cites": "3092413471156974010"
+    },
+    "sN6tNBcAAAAJ:YsMSGLbcyi4C": {
+      "bib": {
+        "title": "Boost UAV-based Object Detection via Scale-Invariant Feature Disentanglement and Adversarial Learning"
+      },
+      "num_citations": 57,
+      "cites": "9362077614907228625,10576375804371784024"
+    },
+    "sN6tNBcAAAAJ:_FxGoFyzp5QC": {
+      "bib": {
+        "title": "Robustflow: Towards robust agentic workflow generation"
+      },
+      "num_citations": 30,
+      "cites": "12336995294052445678"
+    },
+    "sN6tNBcAAAAJ:roLk4NBRz8UC": {
+      "bib": {
+        "title": "UEMM-Air: Enable UAVs to Undertake More Multi-modal Tasks"
+      },
+      "num_citations": 27,
+      "cites": "13604991954340543672,15597861992111744752,2990770446064611500"
+    },
+    "sN6tNBcAAAAJ:qjMakFHDy7sC": {
+      "bib": {
+        "title": "Domain-invariant progressive knowledge distillation for uav-based object detection"
+      },
+      "num_citations": 24,
+      "cites": "9850335933194883975"
+    },
+    "sN6tNBcAAAAJ:KlAtU1dfN6UC": {
+      "bib": {
+        "title": "Remoteagent: Bridging vague human intents and earth observation with rl-based agentic mllms"
+      },
+      "num_citations": 19,
+      "cites": "3289867629243565156"
+    },
+    "sN6tNBcAAAAJ:Tyk-4Ss8FVUC": {
+      "bib": {
+        "title": "Co-LLaVA: Efficient remote sensing visual question answering via model collaboration"
+      },
+      "num_citations": 18,
+      "cites": "2789330227821932981"
+    },
+    "sN6tNBcAAAAJ:hqOjcs7Dif8C": {
+      "bib": {
+        "title": "Remotetrimmer: Adaptive structural pruning for remote sensing image classification"
+      },
+      "num_citations": 12,
+      "cites": "9764279324933833832"
+    },
+    "sN6tNBcAAAAJ:qxL8FJ1GzNcC": {
+      "bib": {
+        "title": "RISE: Adaptive Imagination for World Action Models"
+      },
+      "num_citations": 10,
+      "cites": "13503556380169629617"
+    },
+    "sN6tNBcAAAAJ:M3ejUd6NZC8C": {
+      "bib": {
+        "title": "The DAWN of World-Action Interactive Models"
+      },
+      "num_citations": 10,
+      "cites": "4313327423999556076"
+    },
+    "sN6tNBcAAAAJ:d1gkVwhDpl0C": {
+      "bib": {
+        "title": "AerialFace: A Light Weight Framework for Unmanned Aerial Vehicle Face Recognition"
+      },
+      "num_citations": 7,
+      "cites": "12685607836677943905"
+    },
+    "sN6tNBcAAAAJ:zYLM7Y9cAGgC": {
+      "bib": {
+        "title": "A Encoder-Decoder Framework for Foundation Model-based Remote Sensing Semantic Segmentation"
+      },
+      "num_citations": 5,
+      "cites": "5140394384475560738"
+    },
+    "sN6tNBcAAAAJ:Zph67rFs4hoC": {
+      "bib": {
+        "title": "RemoteShield: Enable Robust Multimodal Large Language Models for Earth Observation"
+      },
+      "num_citations": 4,
+      "cites": "6043616922516129522"
+    },
+    "sN6tNBcAAAAJ:8k81kl-MbHgC": {
+      "bib": {
+        "title": "AirNavigation: Let UAV Navigation Tell Its Own Story"
+      },
+      "num_citations": 4,
+      "cites": "11284006275684994084"
+    },
+    "sN6tNBcAAAAJ:LkGwnXOMwfcC": {
+      "bib": {
+        "title": "Unifying Large Language Models and Knowledge Graphs for Poultry Diseases Diagnosis"
+      },
+      "num_citations": 4,
+      "cites": "9874765882452710753"
+    },
+    "sN6tNBcAAAAJ:Wp0gIr-vW9MC": {
+      "bib": {
+        "title": "Dronewam: Efficient world action model for drone visual navigation"
+      },
+      "num_citations": 3,
+      "cites": "16909707007199106402"
+    },
+    "sN6tNBcAAAAJ:4TOpqqG69KYC": {
+      "bib": {
+        "title": "Heterogeneous Knowledge Distillation Fostered Pre-training for remote sensing object detection"
+      },
+      "num_citations": 3,
+      "cites": "18060869048591396092"
+    },
+    "sN6tNBcAAAAJ:_kc_bZDykSQC": {
+      "bib": {
+        "title": "RemoteZero: Geospatial Reasoning with Zero Human Annotations"
+      },
+      "num_citations": 3,
+      "cites": "1903568197806096817"
+    },
+    "sN6tNBcAAAAJ:4DMP91E08xMC": {
+      "bib": {
+        "title": "From Perception to Reasoning in Remote Sensing: A Survey and Outlook"
+      },
+      "num_citations": 2,
+      "cites": "4500248838299115396"
+    },
+    "sN6tNBcAAAAJ:YOwf2qJgpHMC": {
+      "bib": {
+        "title": "Evaluating Remote Sensing Image Captions Beyond Metric Biases"
+      },
+      "num_citations": 2,
+      "cites": "11941586529451618950"
+    },
+    "sN6tNBcAAAAJ:WF5omc3nYNoC": {
+      "bib": {
+        "title": "Chain-of-Talkers (CoTalk): Fast Human Annotation of Dense Image Captions"
+      },
+      "num_citations": 2,
+      "cites": "4266781324159627363"
+    },
+    "sN6tNBcAAAAJ:u5HHmVD_uO8C": {
+      "bib": {
+        "title": "Single sample face recognition based on identity-attribute disentanglement and adversarial feature augmentation"
+      },
+      "num_citations": 2,
+      "cites": "1577334535896170429"
+    },
+    "sN6tNBcAAAAJ:dhFuZR0502QC": {
+      "bib": {
+        "title": "RemoteEvolver: Expanding Earth Observation Capabilities through Agent Harness Evolution"
+      },
+      "num_citations": 1,
+      "cites": "2364302473030938172"
+    },
+    "sN6tNBcAAAAJ:aqlVkmm33-oC": {
+      "bib": {
+        "title": "Gradient Mirage: Trainable yet Label-Unidentifiable Gradients in Large Language Model Split Learning"
+      },
+      "num_citations": 1,
+      "cites": "9781959921472219709"
+    },
+    "sN6tNBcAAAAJ:3fE2CSJIrl8C": {
+      "bib": {
+        "title": "Learning Where to Look: VLM-Assisted Efficient Inference for Sparse Aerial Objects Segmentation"
+      },
+      "num_citations": 1,
+      "cites": "4346877684842027492"
+    },
+    "sN6tNBcAAAAJ:ZeXyd9-uunAC": {
+      "bib": {
+        "title": "ChangeJEPA: Learning and Planning in the Space of Changes"
+      },
+      "num_citations": 0,
+      "cites": ""
+    },
+    "sN6tNBcAAAAJ:L8Ckcad2t8MC": {
+      "bib": {
+        "title": "Omni Referring Expression Segmentation for Earth Observation"
+      },
+      "num_citations": 0,
+      "cites": ""
+    },
+    "sN6tNBcAAAAJ:7PzlFSSx8tAC": {
+      "bib": {
+        "title": "Towards Controllable Virtual UAV Benchmark Generation"
+      },
+      "num_citations": 0,
+      "cites": ""
+    },
+    "sN6tNBcAAAAJ:QIV2ME_5wuYC": {
+      "bib": {
+        "title": "AerialOcc: Unified 3D Aerial Perception without Task-Specific Head"
+      },
+      "num_citations": 0,
+      "cites": ""
+    },
+    "sN6tNBcAAAAJ:9ZlFYXVOiuMC": {
+      "bib": {
+        "title": "Commanding at the Speed of Sound: Audio-Centric Referring Expression Segmentation for Aerial Scenes"
+      },
+      "num_citations": 0,
+      "cites": ""
+    },
+    "sN6tNBcAAAAJ:0EnyYjriUFMC": {
+      "bib": {
+        "title": "Disentangle Object and Non-object Infrared Features via Language Guidance"
+      },
+      "num_citations": 0,
+      "cites": ""
+    }
+  }
+}
